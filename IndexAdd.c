@@ -16,7 +16,7 @@ int main()
             
             if((P+Q)==target && (P!=Q))
             {
-                printf("Index of arrays that sum up to target are %d & %d",i,j);
+                printf("Index of arrays that sum up to target are %d & %d\n",i,j);
 
             }
             else
