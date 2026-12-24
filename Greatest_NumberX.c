@@ -4,21 +4,6 @@ int max_of_four(int *ptr)
 {
     int max=10;
 
-    printf("%d\n",ptr);
-    printf("%d\n",*ptr);
-    ptr++;
-    printf("%d\n",ptr);
-    printf("%d\n",*ptr);
-    ptr++;
-    printf("%d\n",ptr);
-    printf("%d\n",*ptr);
-    ptr++;
-    printf("%d\n",ptr);
-    printf("%d\n",*ptr);
-    ptr++;
-    printf("%d\n",ptr);
-    printf("%d\n",*ptr);
-
     int iCnt=0;
     int iSum=0;
     for(iCnt=0; iCnt<5 ; iCnt++)
