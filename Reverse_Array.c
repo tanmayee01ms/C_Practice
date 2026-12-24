@@ -66,7 +66,7 @@ int main()
 
     Display_Array(iArr, N);
     
-
-
+    free(iArr);
+    
     return 0;
 }
